@@ -1,0 +1,15 @@
+# Definindo as configurações do projeto em Python
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkedin-ai-agent"
+version = "0.1.0"
+description = "Personal AI agent for LinkedIn content creation and publishing"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+]
